@@ -3,8 +3,8 @@ class Fabrica < Formula
 
   desc "File tools you'd otherwise find on ad-filled websites, run on your own computer"
   homepage "https://github.com/adriandrotar/fabrica"
-  url "https://github.com/adriandrotar/fabrica/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "1c6ae24862bb3ca5eba5d0784cba1910798d3d28e9d096335a8e4fec29e7912a"
+  url "https://github.com/adriandrotar/fabrica/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "914993812aa6a8c4ba73afb1264a4d220a22acd0988bca5a04eceb829950f0c6"
   license "MIT"
 
   depends_on "ffmpeg"
